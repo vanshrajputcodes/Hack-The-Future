@@ -1,0 +1,19 @@
+project_id = "txsjpchrvntdmeagwclb"
+
+[functions.ai-tutor]
+verify_jwt = false
+
+[functions.generate-question]
+verify_jwt = false
+
+[functions.explain-error]
+verify_jwt = false
+
+[functions.check-code]
+verify_jwt = false
+
+[functions.chat-assistant]
+verify_jwt = false
+
+[functions.admin-ops]
+verify_jwt = false
