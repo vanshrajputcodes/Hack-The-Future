@@ -1,73 +1,398 @@
-# Welcome to your Lovable project
+<div align="center">
 
-## Project info
+<img src="./assets/logo.svg" width="120"/>
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+# Hack The Future
 
-## How can I edit this code?
+### AI Powered Coding Platform for Focused Learning
 
-There are several ways of editing your application.
+Build coding skills, track productivity, study with friends, and improve consistently through intelligent analytics.
 
-**Use Lovable**
+<br>
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+[Website](https://htf.vanshrajput.in) •
+[Documentation](#) •
+[Report Bug](#) •
+[Request Feature](#)
 
-Changes made via Lovable will be committed automatically to this repo.
+</div>
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## About
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Hack The Future is an AI-powered coding platform built to help students become better programmers through structured practice, intelligent assistance, and measurable study habits.
 
-Follow these steps:
+Traditional coding platforms evaluate only the final answer.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Hack The Future evaluates the entire learning journey.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+From solving coding challenges to tracking concentration, analyzing productivity, managing study sessions, and collaborating with friends, every feature is designed to improve consistency rather than simply increasing problem counts.
 
-# Step 3: Install the necessary dependencies.
-npm i
+The platform combines technical interview preparation, AI assistance, behavioral analytics, and collaborative learning into one modern ecosystem.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+---
+
+# Features
+
+## AI Assisted Coding
+
+Practice interview-level programming problems inside a distraction-free coding environment.
+
+Features include
+
+• Curated coding challenges
+
+• Multiple difficulty levels
+
+• Topic-based learning
+
+• Company-specific questions
+
+• Smart AI tutor
+
+• Hint generation
+
+• Solution review
+
+• Built-in compiler
+
+• Multi-language support
+
+---
+
+## Focus Mode
+
+One of the platform's most distinctive capabilities.
+
+Instead of simply measuring study duration, Focus Mode evaluates the quality of every session.
+
+During each session the system tracks
+
+• Total focused time
+
+• Break duration
+
+• Number of distractions
+
+• Chair movement
+
+• Phone usage
+
+• Session consistency
+
+• Focus score
+
+• Productivity timeline
+
+This enables students to understand how they actually study rather than how long they remain logged in.
+
+---
+
+## Productivity Analytics
+
+Every learning session generates actionable insights.
+
+Visual reports include
+
+• Daily performance
+
+• Weekly trends
+
+• Study consistency
+
+• Focus distribution
+
+• Productivity graphs
+
+• Distraction analysis
+
+• Improvement recommendations
+
+These metrics help transform study habits into measurable progress.
+
+---
+
+## Community Learning
+
+Learning becomes significantly more engaging through collaborative study.
+
+Users can
+
+• Create communities
+
+• Join study groups
+
+• Practice together
+
+• Share progress
+
+• Compete with friends
+
+• Stay accountable
+
+---
+
+## Coding Workspace
+
+Designed for speed and clarity.
+
+Includes
+
+• Modern code editor
+
+• Instant execution
+
+• Test runner
+
+• Output console
+
+• Language selection
+
+• Code reset
+
+• Copy solutions
+
+---
+
+## Progress Tracking
+
+Monitor long-term growth with a unified dashboard.
+
+Track
+
+• Problems solved
+
+• Daily streaks
+
+• Difficulty distribution
+
+• Topic completion
+
+• Weekly activity
+
+• Overall consistency
+
+---
+
+## AI Tutor
+
+Receive contextual guidance while solving problems.
+
+The AI assistant can
+
+• Explain concepts
+
+• Debug solutions
+
+• Optimize algorithms
+
+• Teach approaches
+
+• Answer programming questions
+
+---
+
+## Modern User Experience
+
+Every interface has been designed with productivity in mind.
+
+Highlights
+
+• Responsive layout
+
+• Dark interface
+
+• Smooth animations
+
+• Minimal distractions
+
+• High-performance rendering
+
+• Keyboard-first workflow
+
+---
+
+# Why Hack The Future
+
+Most coding platforms stop after evaluating whether your code passes the test cases.
+
+Hack The Future focuses on what happens before the solution.
+
+It measures concentration.
+
+It measures consistency.
+
+It measures productivity.
+
+It helps students understand not only how they code, but how they learn.
+
+---
+
+# Technology
+
+Frontend
+
+• React
+
+• TypeScript
+
+• Tailwind CSS
+
+Backend
+
+• Node.js
+
+• Express
+
+Database
+
+• PostgreSQL
+
+Authentication
+
+• Clerk / Firebase Authentication
+
+AI
+
+• OpenAI
+
+• Gemini
+
+Developer Tools
+
+• Monaco Editor
+
+• Vite
+
+---
+
+# Project Structure
+
+```
+src/
+
+├── app/
+
+├── components/
+
+├── features/
+
+├── hooks/
+
+├── layouts/
+
+├── pages/
+
+├── services/
+
+├── store/
+
+├── styles/
+
+├── types/
+
+└── utils/
+```
+
+---
+
+# Local Development
+
+Clone the repository
+
+```bash
+git clone https://github.com/vanshrajputcodes/Hack-The-Future.git
+```
+
+Move into the project
+
+```bash
+cd Hack-The-Future
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Build production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm run build
+```
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+# Roadmap
 
-## What technologies are used for this project?
+- AI Interview Simulator
 
-This project is built with:
+- Live Coding Battles
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- Smart Study Communities
 
-## How can I deploy this project?
+- Browser Extension
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+- Resume Builder
 
-## Can I connect a custom domain to my Lovable project?
+- Placement Preparation
 
-Yes, you can!
+- Recruiter Dashboard
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+- Mobile Application
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- AI Learning Reports
+
+- XP Reward System
+
+---
+
+# Contributing
+
+Contributions are welcome.
+
+If you have ideas that improve the learning experience, productivity tracking, or AI capabilities, feel free to open an issue or submit a pull request.
+
+---
+
+# Founder
+
+**Vansh Raj Singh**
+
+Building AI-powered products that help students learn better, code smarter, and stay consistent.
+
+Portfolio
+
+https://vanshrajput.in
+
+Platform
+
+https://htf.vanshrajput.in
+
+---
+
+# License
+
+This project is released under the MIT License.
+
+---
+
+<div align="center">
+
+### Learn Better
+
+### Stay Focused
+
+### Build Consistently
+
+### Become Future Ready
+
+</div>
